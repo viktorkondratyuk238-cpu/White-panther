@@ -1,0 +1,20 @@
+Category,Part,Choice,Qty,Approx total weight (g),Notes
+Plane,Receiver,BetaFPV ELRS Lite RX 2.4GHz flat antenna V1.2,1,0.5,Bench test 3 PWM outputs first; fallback Happymodel EPW6
+Plane,Servo,JX PDI-1102HB,2,4.2,Elevons; powered from 5 V boost
+Plane,Motor,BetaFPV 0802 Champion 28000KV,1,1.9,Rear pusher
+Plane,Propeller,40 mm two-blade,1,0.6,Buy spares; check 1 mm shaft fit and pusher direction
+Plane,ESC,Graupner Ultra Control 10A 1-2S BLHeli_S,1,3,Shorten leads; give it airflow
+Plane,5 V boost,Flywoo 1S 5V 3A BEC module,1,0.4,"Feeds receiver, camera, VTX, servos"
+Plane,Camera and VTX,BetaFPV C03 camera + Air VTX + antenna,1,1.8,"25 mW; channels R3-R6, F2, F4"
+Plane,Battery,BetaFPV LAVA II 1S 280mAh BT2.0,1,6.8,LiHV 4.35 V
+Airframe,Pod,3D printed LW-PLA with small PETG mounts,1,5,"Camera in nose, battery cradle"
+Airframe,Wing and tip fins,"3D printed LW-PLA, 14 cm span x 8 cm chord, reflexed",1,5,Fins about 3 x 3 cm; XPS copy for practice; trim a 20 cm version first
+Airframe,Spar,1 mm carbon rod,1,,Weight included in wing
+Airframe,Extras,"Wire, pushrods, horns, hinge tape, glue, rubber bands",1,2,Foam-safe glue for XPS
+Spares and wiring,Battery pigtail,BT2.0,1,,
+Spares and wiring,Wire,"Silicone 24-26 AWG power, 30 AWG signal",,,
+Spares and wiring,Capacitor,220 uF 10 V,1,,Only if glitches
+Ground,Radio,ELRS transmitter,1,,"Elevon mix, motor cut switch"
+Ground,Goggles,5.8 GHz analog,1,,
+Ground,Charger,1S LiHV with BT2.0,1,,
+Ground,Tools,Multimeter and small kitchen scale,1,,Check weight and thrust
