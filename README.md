@@ -1,5 +1,5 @@
-# GISS
-GISS- *gliding ish space shuttle* is a small RC plane with an analogue camera. weighing just 33g with a wingspan of 15cm
+# White panther
+*White panther* is a small RC plane with an analogue camera. weighing just 33g with a wingspan of 15cm
 Its powered by an 1S betafpv lava II 280mah LiPo
 Its thrust comes from an 0802 motor, in my config the champion edition from betafpv.
 It takes ELRS and outputs PWM with the betafpv air ELRS module which is 'hacked' to have 3 PWM outputs.
